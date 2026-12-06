@@ -58,6 +58,7 @@ Claude Code, Codex처럼 Agent Skills를 읽는 에이전트를 검증 우선 �
 - [x] 실제 로켓 팀이 쓰는 도구로 검증: OpenRocket · RocketPy · OpenFOAM ([보고서](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/blob/main/sim/validation_2026-11-18/README.md))
 - [x] **새 본체 v1.0** ([CAD v2](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/tree/main/cad/body_v2)): 질량 2,089 g (CanSat 없이), 정적 안정 여유 +1.09 cal
 - [x] PLA 지상시험 EDF 로터: 잰 구동 홈에 맞춰 시험 상한 11,000 rpm ([설계](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/blob/main/docs/EDF_로터_설계.md))
+- [x] 현재 본체 시뮬레이션 (2026년 12월): 무게, 강도와 진동, 열과 배터리, 공기 흐름(OpenFOAM), 비행 ([결과와 움직이는 그림](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/blob/main/sim/current_body_2026-12/README.md))
 - [ ] EDF 추력 측정
 - [ ] 벤치 시험: 진동, 로터 지상 시험
 - [ ] 새 본체 자세 제어·펌웨어
@@ -92,6 +93,7 @@ A 3D-printed launch vehicle on a single 90 mm electric ducted fan. It carries a 
 - [x] Checked with the tools real rocket teams use: OpenRocket · RocketPy · OpenFOAM ([report, Korean](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/blob/main/sim/validation_2026-11-18/README.md))
 - [x] **New body v1.0** ([CAD v2](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/tree/main/cad/body_v2)): mass 2,089 g (without CanSat), static margin +1.09 cal
 - [x] PLA ground-test EDF rotor: test cap 11,000 rpm for the measured drive slot ([design, Korean](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/blob/main/docs/EDF_로터_설계.md))
+- [x] Current body simulations (December 2026): mass, strength and vibration, heat and battery, airflow (OpenFOAM), flight ([results and animations, Korean](https://github.com/Yuchan-00/CanSat_EDF_Rocket_with_ATmega128/blob/main/sim/current_body_2026-12/README.md))
 - [ ] Measure EDF thrust
 - [ ] Bench tests: vibration, rotor ground test
 - [ ] Attitude control and firmware for the new body
